@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="EN" lang="EN">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <title>Reservation Hotel Room</title>
+    <link rel="stylesheet" href="ReservasiHotelCSS.css" />
+</head>
+<body>
+    <div class="container">
+        <h1>Reservation Hotel Room</h1>
+        <form action="" method="post" class="reservation-form">
+
+            <fieldset>
+                <legend>Personal Data</legend>
+                <label for="guest_name">Name:</label>
+                <input type="text" id="guest_name" name="guest_name" required />
+
+                <label>Gender:</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="gender" value="Male" /> Male</label>
+                    <label><input type="radio" name="gender" value="Female" /> Female</label>
+                </div>
+
+                <label for="email_address">Email Address:</label>
+                <input type="email" id="email_address" name="email_address" required />
+
+                <label for="telp_number">Telp Number:</label>
+                <input type="tel" id="telp_number" name="telp_number" required />
+            </fieldset>
+
+            <fieldset>
+                <legend>Reservation Room Form</legend>
+                <label for="reservation_name">Reservation Name:</label>
+                <input type="text" id="reservation_name" name="reservation_name" />
+
+                <label for="booking_date">Booking Date:</label>
+                <input type="date" id="booking_date" name="booking_date" />
+
+                <label for="room_type">Room Type:</label>
+                <select id="room_type" name="room_type">
+                    <option>Deluxe</option>
+                    <option>Suite</option>
+                </select>
+
+                <label for="bed_type">Bed Type:</label>
+                <select id="bed_type" name="bed_type">
+                    <option>Single bed</option>
+                    <option>Double bed</option>
+                </select>
+
+                <label>Breakfast:</label>
+                <div class="checkbox-group">
+                    <label><input type="checkbox" name="breakfast" value="With Breakfast" /> With Breakfast</label>
+                    <label><input type="checkbox" name="breakfast" value="Without Breakfast" /> Without Breakfast</label>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Payment</legend>
+                <label for="check_in_date">Check in date:</label>
+                <input type="date" id="check_in_date" name="check_in_date" />
+
+                <label for="check_out_date">Check out date:</label>
+                <input type="date" id="check_out_date" name="check_out_date" />
+
+                <label for="payment_method">Payment Method:</label>
+                <select id="payment_method" name="payment_method">
+                    <option>Cash</option>
+                </select>
+            </fieldset>
+
+            <div class="submit-container">
+                <input type="submit" value="Submit" />
+            </div>
+        </form>
+    </div>
+</body>
+</html>
